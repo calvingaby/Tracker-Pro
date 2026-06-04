@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Field Tracker Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div id="offline-badge" class="hidden">OFFLINE MODE</div>
+    <div class="nav-card">
+        <h2 id="instruction-text">Tap START to begin</h2>
+        <div id="progress-container"><div id="progress-bar"></div></div>
+    </div>
+    <div class="compass-container">
+        <div id="compass-needle-dest" class="needle green"></div>
+        <div id="compass-needle-user" class="needle blue"></div>
+    </div>
+    <div class="stats-panel">
+        <div class="stat-item">Remaining: <span id="dist-val">--</span></div>
+        <div class="stat-item">Accuracy: <span id="acc-val">--</span></div>
+        <div class="stat-item">Coord: <span id="coord-val">--</span></div>
+    </div>
+    <div class="actions">
+        <input type="file" id="import-excel" accept=".xlsx" style="display:none">
+        <button class="btn-field" onclick="document.getElementById('import-excel').click()">Import Excel</button>
+        <button class="btn-field" id="start-btn">ENABLE & START</button>
+    </div>
+    <script src="app.js"></script>
+    <script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');</script>
+</body>
+</html>

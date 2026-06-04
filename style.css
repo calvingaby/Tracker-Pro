@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body { background: #000; color: #fff; font-family: sans-serif; margin: 0; padding: 20px; }
+.hidden { display: none; }
+#offline-badge { background: red; text-align: center; padding: 5px; font-weight: bold; }
+.nav-card { border: 3px solid #ff0; padding: 20px; border-radius: 15px; text-align: center; margin-bottom: 20px; }
+#progress-container { background: #333; height: 20px; width: 100%; }
+#progress-bar { background: #0f0; height: 100%; width: 0%; }
+.compass-container { position: relative; width: 200px; height: 200px; margin: 0 auto; border: 2px solid #555; border-radius: 50%; }
+.needle { position: absolute; top: 10%; left: 50%; width: 4px; height: 40%; transform-origin: bottom; }
+.green { background: #0f0; transform: rotate(0deg); }
+.blue { background: #00f; transform: rotate(45deg); }
+.stats-panel { margin-top: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.btn-field { width: 100%; padding: 15px; margin-top: 10px; background: #222; border: 1px solid #fff; color: #fff; }
